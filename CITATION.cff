@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these RIPEMD-160 Boolean circuits, please cite this release."
+title: "RIPEMD-160 Boolean Circuits (0 NOT Gates): 94,789 Gates (22,288 ANDs) and AND-Depth 882"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ripemd160-boolean-circuits"
